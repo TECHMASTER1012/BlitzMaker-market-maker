@@ -1,7 +1,7 @@
 **Submission Header:** Problem 3: Adversarial Market-Making Agent
 **Candidate Name:** Saksham Mishra
 **Institution & Roll Identifier:** Vellore Institute of Technology (VIT) | 23BCT0228
-**GitHub Repository Link:** https://github.com/TECHMASTER1012/yubi-challenge-bidblitz
+**GitHub Repository Link:** https://github.com/TECHMASTER1012/BlitzMaker-Model-Selection-Rationale-and-Rejected-Alternatives
 **Target Commit Hash:** _[SHA]_
 
 ## 1. Problem Definition
