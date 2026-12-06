@@ -1,0 +1,655 @@
+{
+  "env": {
+    "node": "v22.23.5",
+    "platform": "linux/x64",
+    "seeds": "1..12 (out-of-sample; tuning used 9001-9004)",
+    "stepsPerEpisode": 4000,
+    "tick": "₹0.50 per quintal; 1 lot = 1 quintal",
+    "fees": "taker 0.2 tick/lot, maker rebate 0.1 tick/lot",
+    "limits": "max |inventory| 100 lots, max order 25 lots, drawdown kill 40,000 ticks"
+  },
+  "results": {
+    "calm_wheat": {
+      "BlitzMaker": {
+        "pnlMean": 6218.129105742413,
+        "pnlStd": 565.3114662162606,
+        "sharpeMean": 6.8797954755209005,
+        "maxDDMean": 496.2250940908055,
+        "meanAbsInv": 9.294,
+        "maxAbsInv": 43,
+        "volume": 4904.166666666667,
+        "markout1": 2.366802199193788,
+        "markout10": 2.420644869847437,
+        "markout50": 2.4771724144624865,
+        "uptime": 0.9663749999999998,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": 7570.664240555987,
+        "pnlStd": 1056.4185393215957,
+        "sharpeMean": 6.4547312397443735,
+        "maxDDMean": 1006.6929070491029,
+        "meanAbsInv": 8.564541666666665,
+        "maxAbsInv": 50,
+        "volume": 7732.833333333333,
+        "markout1": 1.8693224858255404,
+        "markout10": 1.8861741977041284,
+        "markout50": 1.8556989265056585,
+        "uptime": 0.9648958333333332,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": 10579.249227025708,
+        "pnlStd": 3419.4852578431114,
+        "sharpeMean": 3.065724267921724,
+        "maxDDMean": 2461.9616210738373,
+        "meanAbsInv": 46.11104166666667,
+        "maxAbsInv": 100,
+        "volume": 8901.583333333334,
+        "markout1": 2.042504605271657,
+        "markout10": 2.0937674552955463,
+        "markout50": 2.143361807797625,
+        "uptime": 0.9149166666666666,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": -1352.5351348135725,
+        "lo": -1815.0198262031836,
+        "hi": -856.2291606331645,
+        "winRate": 0.08333333333333333
+      },
+      "vsNaive": {
+        "meanDiff": -4361.120121283296,
+        "lo": -6179.109564533829,
+        "hi": -2371.71329390461,
+        "winRate": 0.08333333333333333
+      }
+    },
+    "volatile_onion": {
+      "BlitzMaker": {
+        "pnlMean": -1133.6399167013146,
+        "pnlStd": 2420.32600860378,
+        "sharpeMean": -0.3494731062239127,
+        "maxDDMean": 3776.1855957474777,
+        "meanAbsInv": 12.266645833333333,
+        "maxAbsInv": 43,
+        "volume": 2362.5,
+        "markout1": -0.21210299406952363,
+        "markout10": -0.40558397635963495,
+        "markout50": -0.3807337388598025,
+        "uptime": 0.9667708333333332,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": -1101.7295732732607,
+        "pnlStd": 3452.474825343836,
+        "sharpeMean": -0.2715385825992529,
+        "maxDDMean": 4181.811139446999,
+        "meanAbsInv": 6.697354166666667,
+        "maxAbsInv": 51,
+        "volume": 7993.083333333333,
+        "markout1": -0.5180926806235585,
+        "markout10": -0.22811267674988053,
+        "markout50": -0.5851683279357566,
+        "uptime": 0.9576666666666668,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": -9105.645099827434,
+        "pnlStd": 7654.565824523709,
+        "sharpeMean": -0.7739895183823498,
+        "maxDDMean": 17315.779285731325,
+        "meanAbsInv": 49.52885416666667,
+        "maxAbsInv": 100,
+        "volume": 10790.666666666666,
+        "markout1": -1.774375186728875,
+        "markout10": -1.6183392095289895,
+        "markout50": -2.0395075036930908,
+        "uptime": 0.8386666666666667,
+        "kills": 2,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": -31.910343428054148,
+        "lo": -1744.3646084379152,
+        "hi": 2075.980897328791,
+        "winRate": 0.25
+      },
+      "vsNaive": {
+        "meanDiff": 7972.005183126118,
+        "lo": 3301.403454022626,
+        "hi": 11907.995408892744,
+        "winRate": 0.8333333333333334
+      }
+    },
+    "toxic_flow": {
+      "BlitzMaker": {
+        "pnlMean": 1618.57249595543,
+        "pnlStd": 1854.3692833942962,
+        "sharpeMean": 1.4379131210265905,
+        "maxDDMean": 1562.1434613843905,
+        "meanAbsInv": 9.404583333333333,
+        "maxAbsInv": 53,
+        "volume": 2408.9166666666665,
+        "markout1": 1.3340092049306316,
+        "markout10": 1.4254182337988608,
+        "markout50": 1.6824802480212213,
+        "uptime": 0.9773124999999999,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": -2948.8368840162984,
+        "pnlStd": 1692.979340273029,
+        "sharpeMean": -1.360768792789315,
+        "maxDDMean": 4042.386315129457,
+        "meanAbsInv": 9.2709375,
+        "maxAbsInv": 68,
+        "volume": 8254.833333333334,
+        "markout1": -1.06703376652034,
+        "markout10": -1.105235512692213,
+        "markout50": -0.8788889990711461,
+        "uptime": 0.9578958333333333,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": -7438.180498226683,
+        "pnlStd": 6076.338990703449,
+        "sharpeMean": -0.9418722446548159,
+        "maxDDMean": 11410.355699467242,
+        "meanAbsInv": 53.56277083333333,
+        "maxAbsInv": 100,
+        "volume": 10847.25,
+        "markout1": -2.2424574924642187,
+        "markout10": -2.1942221941326894,
+        "markout50": -1.7662446559286231,
+        "uptime": 0.7737083333333334,
+        "kills": 1,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": 4567.409379971729,
+        "lo": 3514.4757469319416,
+        "hi": 5522.8510928702035,
+        "winRate": 1
+      },
+      "vsNaive": {
+        "meanDiff": 9056.752994182114,
+        "lo": 6260.878861998316,
+        "hi": 12160.566992821305,
+        "winRate": 1
+      }
+    },
+    "latency_sniper": {
+      "BlitzMaker": {
+        "pnlMean": -4379.582734987266,
+        "pnlStd": 1409.1890953113227,
+        "sharpeMean": -1.2560262744183595,
+        "maxDDMean": 5809.211643134429,
+        "meanAbsInv": 11.613979166666669,
+        "maxAbsInv": 41,
+        "volume": 901.25,
+        "markout1": -10.09993001175048,
+        "markout10": -9.933207493183033,
+        "markout50": -10.965292489008867,
+        "uptime": 0.9831666666666666,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": -9007.195017392523,
+        "pnlStd": 3035.9147207393103,
+        "sharpeMean": -2.0570723963988575,
+        "maxDDMean": 9986.092119066127,
+        "meanAbsInv": 6.719125000000001,
+        "maxAbsInv": 57,
+        "volume": 6563.25,
+        "markout1": -3.3481738557885343,
+        "markout10": -3.0596383151687188,
+        "markout50": -3.098282362020401,
+        "uptime": 0.9658541666666666,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": -13946.397018915412,
+        "pnlStd": 8444.957588891677,
+        "sharpeMean": -1.1558511969760914,
+        "maxDDMean": 18910.121613894255,
+        "meanAbsInv": 40.236687499999995,
+        "maxAbsInv": 100,
+        "volume": 7771.833333333333,
+        "markout1": -4.876261943495947,
+        "markout10": -4.610797702267309,
+        "markout50": -4.960228284696426,
+        "uptime": 0.6845416666666667,
+        "kills": 7,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": 4627.612282405257,
+        "lo": 3008.1574401866646,
+        "hi": 6110.493500338782,
+        "winRate": 0.9166666666666666
+      },
+      "vsNaive": {
+        "meanDiff": 9566.81428392814,
+        "lo": 4646.852077494836,
+        "hi": 13376.62440423203,
+        "winRate": 0.8333333333333334
+      }
+    },
+    "spoofing": {
+      "BlitzMaker": {
+        "pnlMean": 6454.355452201555,
+        "pnlStd": 665.1141698061709,
+        "sharpeMean": 7.150231974568342,
+        "maxDDMean": 483.0597678359616,
+        "meanAbsInv": 9.563604166666666,
+        "maxAbsInv": 47,
+        "volume": 5134.416666666667,
+        "markout1": 2.3004000777837663,
+        "markout10": 2.3207792448722673,
+        "markout50": 2.360988098215248,
+        "uptime": 0.9545208333333335,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": 5333.164063092101,
+        "pnlStd": 2060.979414464138,
+        "sharpeMean": 2.703179425511873,
+        "maxDDMean": 2287.2479074281596,
+        "meanAbsInv": 8.860625,
+        "maxAbsInv": 76,
+        "volume": 9002.75,
+        "markout1": 1.0148670528934456,
+        "markout10": 1.0271042709588603,
+        "markout50": 1.0650441332915017,
+        "uptime": 0.9366249999999999,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": 15571.321728658799,
+        "pnlStd": 2814.8184501570004,
+        "sharpeMean": 4.453004483978745,
+        "maxDDMean": 1938.8681137020205,
+        "meanAbsInv": 48.64877083333332,
+        "maxAbsInv": 100,
+        "volume": 11550.166666666666,
+        "markout1": 2.316423703533379,
+        "markout10": 2.3612598324185696,
+        "markout50": 2.4423792359890606,
+        "uptime": 0.8564166666666667,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": 1121.1913891094532,
+        "lo": -82.6716844503301,
+        "hi": 2334.3165252958383,
+        "winRate": 0.5833333333333334
+      },
+      "vsNaive": {
+        "meanDiff": -9116.966276457242,
+        "lo": -10748.75961416368,
+        "hi": -7537.142286244151,
+        "winRate": 0
+      }
+    },
+    "harvest_shock": {
+      "BlitzMaker": {
+        "pnlMean": 14747.120666495583,
+        "pnlStd": 7295.764255558128,
+        "sharpeMean": 1.7463457911809737,
+        "maxDDMean": 5491.066505032086,
+        "meanAbsInv": 17.290187500000002,
+        "maxAbsInv": 41,
+        "volume": 376.4166666666667,
+        "markout1": -8.01656964964234,
+        "markout10": -6.027114035306416,
+        "markout50": -6.096550033303193,
+        "uptime": 0.9836250000000001,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": -19042.364205559268,
+        "pnlStd": 1485.6926231761547,
+        "sharpeMean": -2.8165560811683625,
+        "maxDDMean": 19949.595330429245,
+        "meanAbsInv": 5.328104166666667,
+        "maxAbsInv": 54,
+        "volume": 4727.666666666667,
+        "markout1": -7.750156047154974,
+        "markout10": -8.007954271228188,
+        "markout50": -8.11946396885396,
+        "uptime": 0.8590416666666667,
+        "kills": 8,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": -25592.767549169657,
+        "pnlStd": 9941.886874869695,
+        "sharpeMean": -2.344683617022978,
+        "maxDDMean": 28521.183432804075,
+        "meanAbsInv": 16.867583333333336,
+        "maxAbsInv": 100,
+        "volume": 2467.1666666666665,
+        "markout1": -12.037443931743352,
+        "markout10": -13.147351656208883,
+        "markout50": -20.69981097756174,
+        "uptime": 0.181875,
+        "kills": 11,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": 33789.484872054854,
+        "lo": 30099.882637582872,
+        "hi": 38019.69432850512,
+        "winRate": 1
+      },
+      "vsNaive": {
+        "meanDiff": 40339.88821566524,
+        "lo": 36307.032450041246,
+        "hi": 43997.01269634983,
+        "winRate": 1
+      }
+    },
+    "bumper_harvest": {
+      "BlitzMaker": {
+        "pnlMean": 11626.325604341679,
+        "pnlStd": 4110.595202035276,
+        "sharpeMean": 1.4399260111575891,
+        "maxDDMean": 5213.790049851761,
+        "meanAbsInv": 19.0778125,
+        "maxAbsInv": 44,
+        "volume": 402.9166666666667,
+        "markout1": -1.753307302386382,
+        "markout10": -2.9670957073371533,
+        "markout50": -1.523328210242824,
+        "uptime": 0.9844166666666667,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": -15080.480873243527,
+        "pnlStd": 5603.543251481949,
+        "sharpeMean": -2.307113058904046,
+        "maxDDMean": 16594.442354571376,
+        "meanAbsInv": 5.6894583333333335,
+        "maxAbsInv": 47,
+        "volume": 5260.25,
+        "markout1": -5.856031189750735,
+        "markout10": -5.52723954861602,
+        "markout50": -5.867623662779288,
+        "uptime": 0.9151874999999999,
+        "kills": 4,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": -26339.131596398172,
+        "pnlStd": 4936.273627257757,
+        "sharpeMean": -2.4324582773304684,
+        "maxDDMean": 28792.09534978202,
+        "meanAbsInv": 13.576666666666668,
+        "maxAbsInv": 100,
+        "volume": 1551.6666666666667,
+        "markout1": -8.080524756794345,
+        "markout10": -9.223791633541689,
+        "markout50": -17.211578420848536,
+        "uptime": 0.10941666666666666,
+        "kills": 12,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": 26706.806477585207,
+        "lo": 22634.966650934133,
+        "hi": 29679.046683655157,
+        "winRate": 1
+      },
+      "vsNaive": {
+        "meanDiff": 37965.457200739846,
+        "lo": 34621.4260992278,
+        "hi": 41122.038001751345,
+        "winRate": 1
+      }
+    },
+    "momentum_ignition": {
+      "BlitzMaker": {
+        "pnlMean": 4516.417378045254,
+        "pnlStd": 1984.2226045073521,
+        "sharpeMean": 2.61684845813292,
+        "maxDDMean": 1256.200406703074,
+        "meanAbsInv": 9.9088125,
+        "maxAbsInv": 60,
+        "volume": 3318.0833333333335,
+        "markout1": 2.5282710796082237,
+        "markout10": 2.569782405853299,
+        "markout50": 2.208380844266694,
+        "uptime": 0.9615,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": 10353.956667015065,
+        "pnlStd": 3678.0055515039294,
+        "sharpeMean": 2.3015733487011256,
+        "maxDDMean": 3288.52922044264,
+        "meanAbsInv": 9.239625,
+        "maxAbsInv": 99,
+        "volume": 7316.833333333333,
+        "markout1": 2.827329816576311,
+        "markout10": 2.811008856520386,
+        "markout50": 2.6352817731364926,
+        "uptime": 0.9460208333333334,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": 8830.376177944398,
+        "pnlStd": 6713.110111551976,
+        "sharpeMean": 1.352643464999786,
+        "maxDDMean": 5328.871366631361,
+        "meanAbsInv": 45.8205,
+        "maxAbsInv": 100,
+        "volume": 10602,
+        "markout1": 1.4044243942784682,
+        "markout10": 1.3706875326185284,
+        "markout50": 1.443088753540655,
+        "uptime": 0.8799375000000002,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": -5837.539288969811,
+        "lo": -7918.930819916018,
+        "hi": -4002.7844019660624,
+        "winRate": 0
+      },
+      "vsNaive": {
+        "meanDiff": -4313.958799899146,
+        "lo": -7845.062591326478,
+        "hi": -967.3468599864373,
+        "winRate": 0.25
+      }
+    },
+    "mixed_adversarial": {
+      "BlitzMaker": {
+        "pnlMean": -2649.710975761275,
+        "pnlStd": 2766.693675199466,
+        "sharpeMean": -0.9048625751245147,
+        "maxDDMean": 4590.557424877136,
+        "meanAbsInv": 11.615958333333337,
+        "maxAbsInv": 46,
+        "volume": 538,
+        "markout1": -9.442953502357554,
+        "markout10": -8.741770284036887,
+        "markout50": -10.185637239956252,
+        "uptime": 0.9839583333333333,
+        "kills": 0,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "AvellanedaStoikov": {
+        "pnlMean": -12869.72031195333,
+        "pnlStd": 4578.823398818336,
+        "sharpeMean": -2.61443883001195,
+        "maxDDMean": 15168.098855971237,
+        "meanAbsInv": 6.5278125000000005,
+        "maxAbsInv": 98,
+        "volume": 5378.5,
+        "markout1": -5.771067324134087,
+        "markout10": -6.01359076571683,
+        "markout50": -6.079281007235846,
+        "uptime": 0.8395625,
+        "kills": 4,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "NaiveSymmetric": {
+        "pnlMean": -16607.442164089265,
+        "pnlStd": 6790.423436216749,
+        "sharpeMean": -1.5310943793933955,
+        "maxDDMean": 20232.04841058003,
+        "meanAbsInv": 40.64570833333334,
+        "maxAbsInv": 100,
+        "volume": 6582.916666666667,
+        "markout1": -7.070965978269888,
+        "markout10": -7.193447065513813,
+        "markout50": -8.464137370166986,
+        "uptime": 0.6182916666666667,
+        "kills": 8,
+        "violations": 0,
+        "conservationBreaks": 0
+      },
+      "vsAS": {
+        "meanDiff": 10220.009336192055,
+        "lo": 7069.619690589745,
+        "hi": 13245.358457997723,
+        "winRate": 0.9166666666666666
+      },
+      "vsNaive": {
+        "meanDiff": 13957.731188327989,
+        "lo": 10432.384832931979,
+        "hi": 16998.279991750813,
+        "winRate": 1
+      }
+    }
+  },
+  "ablation": {
+    "full model": {
+      "calm_wheat": 6217.3283385470995,
+      "volatile_onion": -913.0172318248099,
+      "toxic_flow": 1469.713737392199,
+      "latency_sniper": -4669.557993902956,
+      "spoofing": 6262.276950231693,
+      "harvest_shock": 12279.360424072474,
+      "bumper_harvest": 9994.56378083361,
+      "momentum_ignition": 4723.4001368861445,
+      "mixed_adversarial": -1928.899661245212,
+      "total": 33435.16848099024
+    },
+    "- directional cooldown": {
+      "calm_wheat": 5578.894469391981,
+      "volatile_onion": -3807.5093969700447,
+      "toxic_flow": -607.4348743220999,
+      "latency_sniper": -6514.107133606044,
+      "spoofing": 5755.031713889752,
+      "harvest_shock": 11338.720038848553,
+      "bumper_harvest": 9322.135602376384,
+      "momentum_ignition": 4316.347687468062,
+      "mixed_adversarial": -3931.520394299794,
+      "total": 21450.55771277675
+    },
+    "- toxicity widening (VPIN+markout)": {
+      "calm_wheat": 6162.2144812202605,
+      "volatile_onion": 77.44748759049054,
+      "toxic_flow": 2593.348335660384,
+      "latency_sniper": -3683.104937824377,
+      "spoofing": 6373.8456665861795,
+      "harvest_shock": -6653.908776361718,
+      "bumper_harvest": -6210.446961287275,
+      "momentum_ignition": 5195.48537275725,
+      "mixed_adversarial": -2353.2154358220255,
+      "total": 1501.6652325191694
+    },
+    "- flow guard": {
+      "calm_wheat": 6240.333899357818,
+      "volatile_onion": -1449.320624611117,
+      "toxic_flow": 1510.396960886995,
+      "latency_sniper": -4080.797405206643,
+      "spoofing": 6198.919249411274,
+      "harvest_shock": 11952.275478063999,
+      "bumper_harvest": 9898.92025432839,
+      "momentum_ignition": 4492.518537181733,
+      "mixed_adversarial": -2461.610863155851,
+      "total": 32301.6354862566
+    },
+    "- Kyle-lambda fair shift": {
+      "calm_wheat": 6217.8283385470995,
+      "volatile_onion": -1332.9739779434137,
+      "toxic_flow": 1760.7422153052316,
+      "latency_sniper": -4153.818731342619,
+      "spoofing": 6268.967729428312,
+      "harvest_shock": 11874.479038248068,
+      "bumper_harvest": 9637.221410340704,
+      "momentum_ignition": 4757.654184049245,
+      "mixed_adversarial": -2344.7367582336133,
+      "total": 32685.363448399014
+    },
+    "- jump-risk sizing": {
+      "calm_wheat": 6467.677190667402,
+      "volatile_onion": -2291.3700586275713,
+      "toxic_flow": 1602.825437699928,
+      "latency_sniper": -7226.309336376008,
+      "spoofing": 6437.028401462398,
+      "harvest_shock": 9494.500863320922,
+      "bumper_harvest": 9004.947392114795,
+      "momentum_ignition": 5191.760885370375,
+      "mixed_adversarial": -2696.268434414759,
+      "total": 25984.79234121748
+    }
+  },
+  "latencyUs": {
+    "p50": 2.327,
+    "p90": 3.41,
+    "p99": 11.748010000000008,
+    "p999": 62.054034000001614,
+    "max": 9239.948,
+    "n": 432000
+  },
+  "wallSeconds": 20.688,
+  "invariantBreaks": 0
+}

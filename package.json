@@ -1,0 +1,19 @@
+{
+  "name": "yubi-challenge-bidblitz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BlitzMaker: adversarially-robust market-making agent for the BidBlitz agri-commodity exchange (Yubi Problem 3)",
+  "main": "src/mm/index.js",
+  "license": "MIT",
+  "engines": { "node": ">=20.11 <23" },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "bench": "node src/bench/run.js",
+    "bench:quick": "node src/bench/run.js --quick",
+    "tune": "node src/bench/tune.js",
+    "agent:stdio": "node src/mm/adapters/stdio.js",
+    "start": "npm test && npm run bench"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

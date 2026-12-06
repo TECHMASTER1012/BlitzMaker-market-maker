@@ -1,0 +1,7 @@
+**/node_modules
+src/platform
+results
+.git
+docs
+*.md
+!README.md

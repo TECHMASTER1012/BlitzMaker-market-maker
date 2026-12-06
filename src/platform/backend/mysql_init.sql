@@ -1,0 +1,2 @@
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'Anay1012';
+FLUSH PRIVILEGES;

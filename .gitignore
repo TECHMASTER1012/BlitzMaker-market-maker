@@ -1,0 +1,12 @@
+**/node_modules
+src/platform/frontend/build
+src/platform/backend/.env
+src/platform/frontend/.env
+src/platform/backend/uploads/*
+!src/platform/backend/uploads/.gitkeep
+src/platform/backend/db/*.sqlite
+npm-debug.log*
+*.log
+.DS_Store
+.vscode/
+.idea/
