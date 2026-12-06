@@ -2,7 +2,7 @@
 **Candidate Name:** Saksham Mishra
 **Institution & Roll Identifier:** Vellore Institute of Technology (VIT) | 23BCT0228
 **GitHub Repository Link:** https://github.com/TECHMASTER1012/BlitzMaker-Model-Selection-Rationale-and-Rejected-Alternatives
-**Target Commit Hash:** _[SHA]_
+**Target Commit Hash:** 173346336cd651542bdf33246cf9a2048994fdba
 
 ## 1. Problem Definition
 A market maker earns the spread but trades against counterparties who know more (informed flow), react faster (snipers) or try to mislead it (spoofers, momentum ignition). The goal is to stay profitable after adverse selection while holding hard risk limits.
