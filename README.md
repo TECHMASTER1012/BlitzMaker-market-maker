@@ -1,7 +1,5 @@
 # BidBlitz × BlitzMaker: an adversarial market-making agent
 
-**Yubi Engineering Campus Challenge: Problem 3, Adversarial Market-Making Agent**
-
 BidBlitz started as a real-time auction floor for agricultural produce. This
 submission adds a **continuous-trading venue** for standard agri lots (wheat,
 onion, mango, priced per quintal) and **BlitzMaker**, an automated market maker
